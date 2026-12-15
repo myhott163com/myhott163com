@@ -7,8 +7,12 @@ My research interests include:
 - **Vision-language and action models** — multimodal evaluation, agent reliability, and embodied decision-making.
 - **Robotics and world models** — grounding predictions in actions, environment dynamics, and physical outcomes.
 
-## Research
+## Selected Publications
 
+- **Do Multimodal Foundation Models Truly Generalize? Exposing Failure Modes Across Perception, Reasoning, and Action** — *CVPR 2026 Workshop (MMFM)*.  
+  [Paper](https://openaccess.thecvf.com/content/CVPR2026W/MMFM5/papers/Guruprasad_Do_Multimodal_Foundation_Models_Truly_Generalize_Exposing_Failure_Modes_Across_CVPRW_2026_paper.pdf)
+- **Attributing Agentic Failure in Reasoning Vision-Language Models with Interactive 2D Environments** — *NeurIPS 2026 Workshop (VLM4RWD)*.  
+  [arXiv](https://arxiv.org/abs/2611.33162)
 - **Process-Supervised GRPO on Latent Recurrent States Improves Mathematical Reasoning** — *EMNLP 2025 Findings*.  
   [ACL Anthology](https://aclanthology.org/2025.findings-emnlp.669/) · [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.669)
 
@@ -27,3 +31,4 @@ My research interests include:
 ## Find me
 
 - [GitHub](https://github.com/myhott163com)
+- [Google Scholar](https://scholar.google.com/citations?user=OvGZgEAAAAAJ&hl=en&oi=sra)
